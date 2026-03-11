@@ -1,0 +1,12 @@
+1. 01_create_database.sql
+2. 02_filegroups.sql
+3. 03_constraints.sql
+4. 04_indexes.sql
+5. 05_views.sql
+6. 06_advanced_views.sql
+7. 07_triggers.sql
+8. 08_audit_tables.sql
+9. 09_stored_procedures.sql
+10. 10_permissions.sql
+11. 11_sample_data.sql
+12. 12_test_queries.sql
