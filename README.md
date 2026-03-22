@@ -176,7 +176,9 @@ Run:
 
 ## 👨‍💻 Author
 
-**Mohamed Ashraf**  
+**Mohamed Ashraf**
+**Hazem Osama**
+**Amira Yasser**  
 Data Engineering Trainee – ITI
 
 ---
